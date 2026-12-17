@@ -21,6 +21,10 @@
   ],
   "news": [
     {
+      "date": "[Dec 2026]",
+      "html": "Two papers accepted to <strong>ICLR 2027</strong>: <a href=\"https://arxiv.org/abs/2609.34786\">PaCTS</a> and <a href=\"https://arxiv.org/abs/2609.13956\">Tabby</a>."
+    },
+    {
       "date": "[Sep 2026]",
       "html": "Released <strong>PaCTS</strong>, instance-adaptive prompts for frozen time-series foundation models, as an <a href=\"https://arxiv.org/abs/2609.34786\">arXiv preprint</a>."
     },

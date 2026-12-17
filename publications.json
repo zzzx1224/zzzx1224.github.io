@@ -2,8 +2,8 @@
   {
     "title": "Instance-Adaptive Prompts as Context for Time-Series Foundation Models",
     "authors": "Zehao Xiao, Shifeng Xie, Lei Zan, Jianfeng Zhang, Lujia Pan, Ievgen Redko, Malik Tiomoko, Keli Zhang",
-    "venue": "arXiv preprint",
-    "year": 2026,
+    "venue": "ICLR",
+    "year": 2027,
     "links": {
       "Paper": "https://arxiv.org/abs/2609.34786",
       "Workshop version": "https://openreview.net/forum?id=YCedi8zejy"
@@ -15,8 +15,8 @@
   {
     "title": "Tabby: An Open Pretraining Recipe for Time Series Foundation Models",
     "authors": "Shifeng Xie, Bahaeddine Abdessalem, Zehao Xiao, Youssef Attia El Hili, Ambroise Odonnat, Zhiwei Dong, Lei Zan, Themis Palpanas, Jianfeng Zhang, Lujia Pan, Keli Zhang, Malik Tiomoko",
-    "venue": "Preprint (Technical Report)",
-    "year": 2026,
+    "venue": "ICLR",
+    "year": 2027,
     "cv_contrib": "Core research contributor",
     "links": {
       "Paper": "https://arxiv.org/abs/2609.13956",
