@@ -13,6 +13,13 @@
     "cover": "publication_zehao/covers/instance-adaptive-prompts-as-context-for-time-series-foundation.png"
   },
   {
+    "title": "Tabby-Pretrain: A Recipe for Continuable Pretraining of Time Series Foundation Models",
+    "authors": "Shifeng Xie, Bahaeddine Abdessalem, Zehao Xiao, Youssef Attia El Hili, Ambroise Odonnat, Zhiwei Dong, Lei Zan, Themis Palpanas, Jianfeng Zhang, Lujia Pan, Keli Zhang, Malik Tiomoko",
+    "venue": "ICLR",
+    "year": 2027,
+    "cover": "publication_zehao/covers/tabby-pretrain-a-recipe-for-continuable-pretraining-of-time-serie.png"
+  },
+  {
     "title": "Tabby: An Open Pretraining Recipe for Time Series Foundation Models",
     "authors": "Shifeng Xie, Bahaeddine Abdessalem, Zehao Xiao, Youssef Attia El Hili, Ambroise Odonnat, Zhiwei Dong, Lei Zan, Themis Palpanas, Jianfeng Zhang, Lujia Pan, Keli Zhang, Malik Tiomoko",
     "venue": "Preprint (Technical Report)",
