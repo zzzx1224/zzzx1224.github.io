@@ -73,7 +73,8 @@ def render_authors(authors):
 
 
 def contrib_note(p):
-    if p.get("cv_contrib"):
+    # "cv_contrib" overrides everything on the CV; an empty string means no note.
+    if "cv_contrib" in p:
         return p["cv_contrib"]
     if p.get("contrib"):
         return p["contrib"]
@@ -86,24 +87,27 @@ def main():
     with open(os.path.join(HERE, "publications.json"), encoding="utf-8") as f:
         pubs = json.load(f)
     # Keep the homepage order in publications.json; group the generated CV by
-    # authorship. Listed-first and equal-first work leads, then Tabby, then the
-    # remaining co-authored publications. Python's sort preserves source order
+    # authorship. Listed-first work leads, then equal-first and corresponding
+    # author, then Tabby, then the remaining co-authored publications. Python's sort preserves source order
     # inside each group.
     def cv_rank(p):
         names = [name.strip() for name in p.get("authors", "").split(",")]
         if names and names[0].rstrip("*").strip() == ME:
             return 0
-        # GO4Align uses a star for corresponding authorship, not equal-first.
-        if p.get("contrib") != "Corresponding author" and any(
+        # Starred but not listed first: equal-first or corresponding author
+        # (GO4Align). Both sit in the second group.
+        if any(
             name.endswith("*") and name.rstrip("*").strip() == ME for name in names
         ):
             return 1
-        if p["title"].startswith("Tabby: An Open Pretraining Recipe"):
+        if p["title"].startswith("Tabby"):
             return 2
         return 3
 
     out = []
-    for p in sorted(pubs, key=cv_rank):
+    # "cv_skip": the entry stays on the homepage but is folded into another
+    # entry on the CV (e.g. a technical report cited from the published paper).
+    for p in sorted((p for p in pubs if not p.get("cv_skip")), key=cv_rank):
         authors = render_authors(p.get("authors", ""))
         title = tex_escape(p["title"])
         venue = tex_escape(p.get("venue", ""))
@@ -118,7 +122,7 @@ def main():
         note_tex = f" ({note})" if note else ""
         out.append(
             f"            \\item {authors}. ``{title},'' {link}{note_tex}\n"
-            f"            \\vspace{{0.3mm}}"
+            f"            \\vspace{{0.1mm}}"
         )
     print("\n".join(out))
 

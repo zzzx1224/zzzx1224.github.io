@@ -17,6 +17,7 @@
     "authors": "Shifeng Xie, Bahaeddine Abdessalem, Zehao Xiao, Youssef Attia El Hili, Ambroise Odonnat, Zhiwei Dong, Lei Zan, Themis Palpanas, Jianfeng Zhang, Lujia Pan, Keli Zhang, Malik Tiomoko",
     "venue": "ICLR",
     "year": 2027,
+    "cv_contrib": "Tech report: \\href{https://arxiv.org/abs/2609.13956}{\\textcolor{link}{arXiv:2609.13956}}; core research contributor",
     "cover": "publication_zehao/covers/tabby-pretrain-a-recipe-for-continuable-pretraining-of-time-serie.png"
   },
   {
@@ -25,6 +26,7 @@
     "venue": "Preprint (Technical Report)",
     "year": 2026,
     "cv_contrib": "Core research contributor",
+    "cv_skip": true,
     "links": {
       "Paper": "https://arxiv.org/abs/2609.13956",
       "Code": "https://github.com/huawei-noah/trustworthyAI"
@@ -229,6 +231,7 @@
     "authors": "Zehao Xiao*, Jiayi Shen*, Xiantong Zhen, Ling Shao, Cees Snoek",
     "venue": "ICML",
     "year": 2021,
+    "cv_contrib": "",
     "tldr": "Introduces weight uncertainty via variational Bayesian inference to better explore domain-invariant learning.",
     "links": {
       "Paper": "https://arxiv.org/abs/2105.04030",
