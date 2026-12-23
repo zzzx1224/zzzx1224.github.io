@@ -17,6 +17,10 @@
     "authors": "Shifeng Xie, Bahaeddine Abdessalem, Zehao Xiao, Youssef Attia El Hili, Ambroise Odonnat, Zhiwei Dong, Lei Zan, Themis Palpanas, Jianfeng Zhang, Lujia Pan, Keli Zhang, Malik Tiomoko",
     "venue": "ICLR",
     "year": 2027,
+    "links": {
+      "Paper": "https://arxiv.org/abs/2609.13956",
+      "Code": "https://github.com/huawei-noah/trustworthyAI"
+    },
     "cv_contrib": "Tech report: \\href{https://arxiv.org/abs/2609.13956}{\\textcolor{link}{arXiv:2609.13956}}; core research contributor",
     "cover": "publication_zehao/covers/tabby-pretrain-a-recipe-for-continuable-pretraining-of-time-serie.png"
   },
